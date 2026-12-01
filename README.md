@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I’m Salva 😎
 
-<!--
-**Spmetal72/Spmetal72** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+An IPN student in Puebla. I’m interested in software engineering and cybersecurity.
 
-Here are some ideas to get you started:
+I am the CEO of **xBit**, an AI-assisted web agency for small businesses in Puebla, Mexico.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I’m learning
+- Python
+- Git and GitHub
+- HTML, CSS, and JavaScript
+- AI-assisted web development
+
+### 💻 My projects
+- **xBit** - Websites and automations for businesses
+- **SpaceRun** - A space-themed game
+- **SpaceX Rocket Landing** - A rocket landing simulation on a platform
+- **Neon Drift** - A 3D racing game
+- **SIGED** - An application registration system
+
+### 🛠️ Technologies I use
+Python | HTML | CSS | JavaScript | VSCode | Cursor | Git | Vercel | Supabase
+
+### 📫 Find me here
+- 🌐 xBit: https://xbit-eight.vercel.app
+- 📸 Instagram: @xbit_web
