@@ -2,7 +2,7 @@
 
 An IPN student in Puebla. I’m interested in software engineering and cybersecurity.
 
-I am the CEO of **xBit**, an AI-assisted web agency for small businesses in Puebla, Mexico.
+I am the CEO of **Next Code**, an AI-assisted web agency for small businesses in Puebla, Mexico.
 
 ### 🚀 What I’m learning
 - Python
@@ -21,5 +21,5 @@ I am the CEO of **xBit**, an AI-assisted web agency for small businesses in Pueb
 Python | HTML | CSS | JavaScript | VSCode | Cursor | Git | Vercel | Supabase
 
 ### 📫 Find me here
-- 🌐 xBit: https://xbit-eight.vercel.app
-- 📸 Instagram: @xbit_web
+- 🌐 xBit: https://nexcodeweb.com/
+- 📸 Instagram: @nextcode.web
