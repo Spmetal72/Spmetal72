@@ -1,3 +1,9 @@
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=28&duration=2600&pause=900&color=111111&center=true&vCenter=true&width=520&lines=CEO+of+NextCode;Websites+%C2%B7+Apps+%C2%B7+AI;Your+vision%2C+our+creation)](https://git.io/typing-svg)
+
+</div>
+
 # 💫 About Me
 
 Hi, I’m Salva 😎
