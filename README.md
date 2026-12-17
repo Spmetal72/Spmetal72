@@ -41,7 +41,6 @@ Estudiante del IPN, interesado en ingeniería aeroespacial, software y cibersegu
 
 - Aprendiendo Python desde cero.
 - Buscando el primer cliente de NextCode.
-- Soñando con cohetes, Marte y mi propio lenguaje de programación.
 
 <div align="center">
 
